@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Vino Wine Scanner</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --burgundy: #721220;
+    --burgundy-dark: #3a0910;
+    --text: #1a1a1a;
+    --text-muted: #555;
+    --bg: #fdfcfb;
+    --border: rgba(0,0,0,0.08);
+  }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); }
+
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: rgba(253,252,251,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 64px;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-icon {
+    width: 36px; height: 36px; border-radius: 9px;
+    background: linear-gradient(135deg, #9e2030, #3a0910);
+    display: flex; align-items: center; justify-content: center; font-size: 18px;
+  }
+  .nav-logo-text { font-size: 20px; font-weight: 700; color: var(--burgundy-dark); }
+  .nav-back { color: var(--burgundy); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .nav-back:hover { text-decoration: underline; }
+
+  .hero-bar {
+    background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+    padding: 80px 5% 48px; margin-top: 64px; text-align: center;
+  }
+  .hero-bar h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; color: white; letter-spacing: -1px; }
+  .hero-bar p { color: rgba(255,255,255,0.65); font-size: 15px; margin-top: 10px; }
+
+  .content { max-width: 740px; margin: 0 auto; padding: 56px 5% 80px; }
+
+  .toc {
+    background: white; border: 1px solid var(--border); border-radius: 16px;
+    padding: 24px 28px; margin-bottom: 48px;
+  }
+  .toc h3 { font-size: 14px; font-weight: 700; color: var(--burgundy); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 14px; }
+  .toc ol { padding-left: 18px; }
+  .toc li { margin-bottom: 8px; }
+  .toc a { color: var(--text-muted); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  .toc a:hover { color: var(--burgundy); }
+
+  .policy-section { margin-bottom: 44px; }
+  .policy-section h2 {
+    font-size: 20px; font-weight: 700; color: var(--burgundy-dark);
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 2px solid rgba(114,18,32,0.1);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .policy-section h2 .num {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: linear-gradient(135deg, #9e2030, #3a0910);
+    color: white; font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .policy-section p { font-size: 15px; color: var(--text-muted); line-height: 1.75; margin-bottom: 14px; }
+  .policy-section ul { padding-left: 20px; margin-bottom: 14px; }
+  .policy-section ul li { font-size: 15px; color: var(--text-muted); line-height: 1.75; margin-bottom: 6px; }
+  .policy-section strong { color: var(--text); font-weight: 600; }
+
+  .highlight-box {
+    background: rgba(114,18,32,0.05); border-left: 3px solid var(--burgundy);
+    border-radius: 0 10px 10px 0; padding: 16px 20px; margin: 16px 0;
+  }
+  .highlight-box p { margin: 0; font-size: 14px; }
+
+  .contact-box {
+    background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+    border-radius: 16px; padding: 32px; text-align: center; margin-top: 48px;
+  }
+  .contact-box h3 { font-size: 20px; font-weight: 700; color: white; margin-bottom: 10px; }
+  .contact-box p { color: rgba(255,255,255,0.7); font-size: 15px; margin-bottom: 20px; }
+  .contact-box a {
+    display: inline-block; background: white; color: var(--burgundy);
+    padding: 12px 28px; border-radius: 10px; font-size: 15px; font-weight: 700;
+    text-decoration: none; transition: transform 0.2s;
+  }
+  .contact-box a:hover { transform: translateY(-2px); }
+
+  footer {
+    background: var(--burgundy-dark); color: rgba(255,255,255,0.5);
+    padding: 32px 5%; text-align: center;
+  }
+  .footer-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 14px; }
+  .footer-links a:hover { color: white; }
+  footer p { font-size: 13px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">🍷</div>
+    <span class="nav-logo-text">Vino</span>
+  </a>
+  <a class="nav-back" href="index.html">← Back to home</a>
+</nav>
+
+<div class="hero-bar">
+  <h1>Privacy Policy</h1>
+  <p>Last updated: May 2025</p>
+</div>
+
+<div class="content">
+
+  <div class="toc">
+    <h3>Contents</h3>
+    <ol>
+      <li><a href="#info">Information We Collect</a></li>
+      <li><a href="#use">How We Use Your Information</a></li>
+      <li><a href="#sharing">Information Sharing</a></li>
+      <li><a href="#storage">Data Storage</a></li>
+      <li><a href="#ai">AI and Camera Usage</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#rights">Your Rights</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <div class="highlight-box">
+    <p>🍷 <strong>The short version:</strong> Vino collects as little data as possible. Your wine cellar stays on your device. We only send wine label images to our AI service for identification, and they are never stored. We do not sell your data to anyone.</p>
+  </div>
+
+  <div class="policy-section" id="info">
+    <h2><span class="num">1</span> Information We Collect</h2>
+    <p>We are committed to collecting only the minimum information necessary to provide you with the best wine scanning experience.</p>
+    <p><strong>Information you provide directly:</strong></p>
+    <ul>
+      <li>Wines you save to your personal cellar (stored locally on your device only)</li>
+      <li>App preferences such as currency and temperature unit settings</li>
+      <li>Questions asked to the AI Sommelier feature</li>
+    </ul>
+    <p><strong>Information collected automatically:</strong></p>
+    <ul>
+      <li>Camera images of wine labels when you tap the scan button</li>
+      <li>Your device location when you use the Winery Map feature (only when permission is granted)</li>
+      <li>Anonymous crash reports and basic app performance data (via Apple's standard crash reporting)</li>
+    </ul>
+  </div>
+
+  <div class="policy-section" id="use">
+    <h2><span class="num">2</span> How We Use Your Information</h2>
+    <p>We use the information we collect solely to provide and improve the Vino app experience:</p>
+    <ul>
+      <li><strong>Wine label images</strong> are sent to Anthropic's Claude AI for identification purposes only. They are processed and immediately discarded — never stored on any server.</li>
+      <li><strong>AI Sommelier questions</strong> are sent to Anthropic's Claude AI to generate answers. Questions are not linked to any personal identity.</li>
+      <li><strong>Location data</strong> is used only to show nearby wineries on the map and is never stored or transmitted.</li>
+      <li><strong>Cellar data</strong> stays entirely on your device and is never transmitted to our servers.</li>
+      <li><strong>Crash reports</strong> help us identify and fix bugs to improve app stability.</li>
+    </ul>
+  </div>
+
+  <div class="policy-section" id="sharing">
+    <h2><span class="num">3</span> Information Sharing</h2>
+    <p>We do not sell, trade, or rent your personal information to any third party. We share limited data only with the following service providers:</p>
+    <ul>
+      <li><strong>Anthropic (Claude AI)</strong> — receives wine label images and AI Sommelier questions solely for the purpose of generating responses. Anthropic's privacy policy applies to this data.</li>
+      <li><strong>Apple</strong> — receives anonymous crash reports and App Store purchase data as part of standard iOS operations.</li>
+    </ul>
+    <p>We may disclose information if required by law, such as in response to a court order or legal process.</p>
+  </div>
+
+  <div class="policy-section" id="storage">
+    <h2><span class="num">4</span> Data Storage and Security</h2>
+    <p>Your personal wine cellar, preferences, and settings are stored locally on your device using Apple's standard iOS storage mechanisms. This data never leaves your device.</p>
+    <p>We do not operate any servers that store your personal data. Wine label images and AI queries are transmitted securely over HTTPS and are not retained after processing.</p>
+    <p>We implement industry-standard security measures to protect any data in transit.</p>
+  </div>
+
+  <div class="policy-section" id="ai">
+    <h2><span class="num">5</span> AI and Camera Usage</h2>
+    <p>Vino uses your device camera to photograph wine labels. The camera is only activated when you are actively using the scanner — it is never used in the background.</p>
+    <p>Wine label images are transmitted to Anthropic's Claude AI service over a secure encrypted connection for the purpose of wine identification. Once a response is generated, the image is not retained by us or, to our knowledge, by Anthropic for training purposes.</p>
+    <div class="highlight-box">
+      <p>🔒 <strong>Your API key security:</strong> The AI connection uses an encrypted API key that is obfuscated within the app binary. We strongly recommend setting spending limits on your Anthropic account as an additional safeguard.</p>
+    </div>
+  </div>
+
+  <div class="policy-section" id="children">
+    <h2><span class="num">6</span> Children's Privacy</h2>
+    <p>Vino is a wine-related application intended for users who are of legal drinking age in their country or region. We do not knowingly collect personal information from anyone under the age of 18.</p>
+    <p>If you are a parent or guardian and believe your child has provided personal information through our app, please contact us at support@casadiscoop.com and we will take appropriate action.</p>
+  </div>
+
+  <div class="policy-section" id="rights">
+    <h2><span class="num">7</span> Your Rights</h2>
+    <p>Because we store virtually no personal data on our servers, most data rights can be exercised directly on your device:</p>
+    <ul>
+      <li><strong>Access and deletion</strong> — your cellar and preferences can be deleted by removing the app from your device.</li>
+      <li><strong>Location access</strong> — can be revoked at any time in iOS Settings → Privacy → Location Services → Vino.</li>
+      <li><strong>Camera access</strong> — can be revoked at any time in iOS Settings → Privacy → Camera → Vino.</li>
+    </ul>
+    <p>If you have any questions about your data or wish to exercise any rights, contact us at support@casadiscoop.com.</p>
+  </div>
+
+  <div class="policy-section" id="changes">
+    <h2><span class="num">8</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes by updating the date at the top of this page. Continued use of the app after any changes constitutes acceptance of the updated policy.</p>
+    <p>We encourage you to review this policy periodically.</p>
+  </div>
+
+  <div class="policy-section" id="contact">
+    <h2><span class="num">9</span> Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your data, please do not hesitate to reach out.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Questions about privacy?</h3>
+    <p>We are happy to help with any questions or concerns about your data.</p>
+    <a href="mailto:support@casadiscoop.com">support@casadiscoop.com</a>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:support@casadiscoop.com">Support</a>
+  </div>
+  <p>© 2025 Vino — Wine Scanner. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

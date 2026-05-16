@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service — Vino Wine Scanner</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --burgundy: #721220;
+    --burgundy-dark: #3a0910;
+    --text: #1a1a1a;
+    --text-muted: #555;
+    --bg: #fdfcfb;
+    --border: rgba(0,0,0,0.08);
+  }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); }
+
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 100;
+    background: rgba(253,252,251,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 64px;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-icon {
+    width: 36px; height: 36px; border-radius: 9px;
+    background: linear-gradient(135deg, #9e2030, #3a0910);
+    display: flex; align-items: center; justify-content: center; font-size: 18px;
+  }
+  .nav-logo-text { font-size: 20px; font-weight: 700; color: var(--burgundy-dark); }
+  .nav-back { color: var(--burgundy); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .nav-back:hover { text-decoration: underline; }
+
+  .hero-bar {
+    background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+    padding: 80px 5% 48px; margin-top: 64px; text-align: center;
+  }
+  .hero-bar h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; color: white; letter-spacing: -1px; }
+  .hero-bar p { color: rgba(255,255,255,0.65); font-size: 15px; margin-top: 10px; }
+
+  .content { max-width: 740px; margin: 0 auto; padding: 56px 5% 80px; }
+
+  .toc {
+    background: white; border: 1px solid var(--border); border-radius: 16px;
+    padding: 24px 28px; margin-bottom: 48px;
+  }
+  .toc h3 { font-size: 14px; font-weight: 700; color: var(--burgundy); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 14px; }
+  .toc ol { padding-left: 18px; }
+  .toc li { margin-bottom: 8px; }
+  .toc a { color: var(--text-muted); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  .toc a:hover { color: var(--burgundy); }
+
+  .policy-section { margin-bottom: 44px; }
+  .policy-section h2 {
+    font-size: 20px; font-weight: 700; color: var(--burgundy-dark);
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 2px solid rgba(114,18,32,0.1);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .policy-section h2 .num {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: linear-gradient(135deg, #9e2030, #3a0910);
+    color: white; font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .policy-section p { font-size: 15px; color: var(--text-muted); line-height: 1.75; margin-bottom: 14px; }
+  .policy-section ul { padding-left: 20px; margin-bottom: 14px; }
+  .policy-section ul li { font-size: 15px; color: var(--text-muted); line-height: 1.75; margin-bottom: 6px; }
+  .policy-section strong { color: var(--text); font-weight: 600; }
+
+  .highlight-box {
+    background: rgba(114,18,32,0.05); border-left: 3px solid var(--burgundy);
+    border-radius: 0 10px 10px 0; padding: 16px 20px; margin: 16px 0;
+  }
+  .highlight-box p { margin: 0; font-size: 14px; }
+
+  .contact-box {
+    background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+    border-radius: 16px; padding: 32px; text-align: center; margin-top: 48px;
+  }
+  .contact-box h3 { font-size: 20px; font-weight: 700; color: white; margin-bottom: 10px; }
+  .contact-box p { color: rgba(255,255,255,0.7); font-size: 15px; margin-bottom: 20px; }
+  .contact-box a {
+    display: inline-block; background: white; color: var(--burgundy);
+    padding: 12px 28px; border-radius: 10px; font-size: 15px; font-weight: 700;
+    text-decoration: none; transition: transform 0.2s;
+  }
+  .contact-box a:hover { transform: translateY(-2px); }
+
+  footer {
+    background: var(--burgundy-dark); color: rgba(255,255,255,0.5);
+    padding: 32px 5%; text-align: center;
+  }
+  .footer-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 14px; }
+  .footer-links a:hover { color: white; }
+  footer p { font-size: 13px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">🍷</div>
+    <span class="nav-logo-text">Vino</span>
+  </a>
+  <a class="nav-back" href="index.html">← Back to home</a>
+</nav>
+
+<div class="hero-bar">
+  <h1>Terms of Service</h1>
+  <p>Last updated: May 2025</p>
+</div>
+
+<div class="content">
+
+  <div class="toc">
+    <h3>Contents</h3>
+    <ol>
+      <li><a href="#acceptance">Acceptance of Terms</a></li>
+      <li><a href="#use">Use of the App</a></li>
+      <li><a href="#age">Age Requirement</a></li>
+      <li><a href="#ai">AI Features and Accuracy</a></li>
+      <li><a href="#purchases">In-App Purchases</a></li>
+      <li><a href="#ip">Intellectual Property</a></li>
+      <li><a href="#disclaimer">Disclaimer of Warranties</a></li>
+      <li><a href="#liability">Limitation of Liability</a></li>
+      <li><a href="#termination">Termination</a></li>
+      <li><a href="#governing">Governing Law</a></li>
+      <li><a href="#changes">Changes to Terms</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </div>
+
+  <div class="highlight-box">
+    <p>🍷 <strong>The short version:</strong> Use Vino responsibly. You must be of legal drinking age. Our AI is helpful but not always perfect — always verify important wine information. Don't misuse the app. We can terminate access for violations.</p>
+  </div>
+
+  <div class="policy-section" id="acceptance">
+    <h2><span class="num">1</span> Acceptance of Terms</h2>
+    <p>By downloading, installing, or using the Vino — Wine Scanner application ("Vino", "the App", "we", "our"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the App.</p>
+    <p>These Terms constitute a legally binding agreement between you and the developers of Vino. Please read them carefully before using the App.</p>
+  </div>
+
+  <div class="policy-section" id="use">
+    <h2><span class="num">2</span> Use of the App</h2>
+    <p>You agree to use Vino only for lawful purposes and in accordance with these Terms. You agree not to:</p>
+    <ul>
+      <li>Use the App in any way that violates applicable local, national, or international laws or regulations</li>
+      <li>Attempt to reverse engineer, decompile, or extract the source code of the App</li>
+      <li>Use automated systems to access or interact with the App in an unauthorized manner</li>
+      <li>Attempt to gain unauthorised access to any part of the App or its systems</li>
+      <li>Use the App to transmit any harmful, offensive, or inappropriate content</li>
+      <li>Resell, redistribute, or commercially exploit the App or its content without our written permission</li>
+    </ul>
+    <p>We reserve the right to terminate your access to the App immediately if you violate any of these conditions.</p>
+  </div>
+
+  <div class="policy-section" id="age">
+    <h2><span class="num">3</span> Age Requirement</h2>
+    <p>Vino is a wine-related application intended exclusively for individuals who are of legal drinking age in their country, state, or region of residence. By using the App, you confirm that you meet this requirement.</p>
+    <p>The minimum age requirement varies by jurisdiction — for example, 18 years in most European countries, 19 in Canada, and 21 in the United States. If you are below the legal drinking age in your jurisdiction, please do not use this App.</p>
+    <p>If we become aware that a user is below legal drinking age, we reserve the right to immediately terminate their access to the App.</p>
+  </div>
+
+  <div class="policy-section" id="ai">
+    <h2><span class="num">4</span> AI Features and Accuracy</h2>
+    <p>Vino uses artificial intelligence (AI) to identify wine labels and provide information including tasting notes, food pairings, pricing estimates, and answers to wine questions. While we strive for accuracy, please be aware of the following:</p>
+    <ul>
+      <li><strong>Wine identification</strong> may not always be 100% accurate. Factors such as lighting, label condition, and image quality can affect results.</li>
+      <li><strong>Pricing information</strong> is an AI estimate and may not reflect current market prices. Always verify prices before making purchasing decisions.</li>
+      <li><strong>AI Sommelier answers</strong> are generated by AI and should be treated as general guidance, not professional sommelier advice.</li>
+      <li><strong>Tasting notes and descriptions</strong> are AI-generated and may vary from your personal experience of a wine.</li>
+    </ul>
+    <div class="highlight-box">
+      <p>⚠️ <strong>Important:</strong> Vino is designed to enhance your wine enjoyment. For significant wine purchases or investment decisions, always consult a qualified professional sommelier or wine merchant.</p>
+    </div>
+    <p>We are not liable for any decisions made based on information provided by the App's AI features.</p>
+  </div>
+
+  <div class="policy-section" id="purchases">
+    <h2><span class="num">5</span> In-App Purchases and Subscriptions</h2>
+    <p>Vino may offer in-app purchases or subscriptions for premium features. All purchases are processed by Apple through the App Store and are subject to Apple's Terms of Service.</p>
+    <ul>
+      <li><strong>Subscriptions</strong> automatically renew unless cancelled at least 24 hours before the end of the current period.</li>
+      <li><strong>Cancellation</strong> must be done through your Apple ID settings. Cancellation takes effect at the end of the current billing period.</li>
+      <li><strong>Refunds</strong> are handled by Apple and subject to Apple's refund policy. We do not process refunds directly.</li>
+      <li><strong>Restore purchases</strong> — if you have previously purchased a premium feature, you can restore it using the "Restore Purchase" option in Settings.</li>
+    </ul>
+    <p>Prices are shown in your local currency and may vary by region. All prices include applicable taxes where required by law.</p>
+  </div>
+
+  <div class="policy-section" id="ip">
+    <h2><span class="num">6</span> Intellectual Property</h2>
+    <p>All content within the Vino App — including but not limited to design, graphics, text, code, logos, and the "Vino" name — is the property of the App's developers and is protected by applicable intellectual property laws.</p>
+    <p>You are granted a limited, non-exclusive, non-transferable licence to use the App for personal, non-commercial purposes. This licence does not include any rights to:</p>
+    <ul>
+      <li>Copy, modify, or distribute the App or its content</li>
+      <li>Create derivative works based on the App</li>
+      <li>Use the App's content for commercial purposes without written permission</li>
+    </ul>
+  </div>
+
+  <div class="policy-section" id="disclaimer">
+    <h2><span class="num">7</span> Disclaimer of Warranties</h2>
+    <p>Vino is provided on an "as is" and "as available" basis without warranties of any kind, either express or implied.</p>
+    <p>We do not warrant that the App will be uninterrupted, error-free, or free of viruses or other harmful components. We do not warrant the accuracy, completeness, or usefulness of any information provided by the App, including AI-generated content.</p>
+    <p>Your use of the App is at your own risk. To the fullest extent permitted by applicable law, we disclaim all warranties, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement.</p>
+  </div>
+
+  <div class="policy-section" id="liability">
+    <h2><span class="num">8</span> Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of, or inability to use, the App.</p>
+    <p>This includes but is not limited to damages arising from:</p>
+    <ul>
+      <li>Incorrect wine identification or information provided by the App</li>
+      <li>Financial losses from wine purchases made based on App information</li>
+      <li>Loss of data or device issues related to App use</li>
+      <li>Interruption or discontinuation of the App or any of its features</li>
+    </ul>
+    <p>Our total liability to you for any claims arising from use of the App shall not exceed the amount you paid for the App in the twelve months preceding the claim.</p>
+  </div>
+
+  <div class="policy-section" id="termination">
+    <h2><span class="num">9</span> Termination</h2>
+    <p>We reserve the right to suspend or terminate your access to the App at any time, with or without notice, for any reason including violation of these Terms.</p>
+    <p>You may stop using the App at any time by deleting it from your device. Upon termination, all licences granted to you will immediately cease.</p>
+    <p>Provisions of these Terms that by their nature should survive termination will survive, including intellectual property provisions, warranty disclaimers, and limitations of liability.</p>
+  </div>
+
+  <div class="policy-section" id="governing">
+    <h2><span class="num">10</span> Governing Law</h2>
+    <p>These Terms shall be governed by and construed in accordance with applicable law. Any disputes arising from these Terms or your use of the App shall be resolved through good faith negotiation. If negotiation fails, disputes will be submitted to the competent courts of the jurisdiction where the App developer is based.</p>
+  </div>
+
+  <div class="policy-section" id="changes">
+    <h2><span class="num">11</span> Changes to These Terms</h2>
+    <p>We reserve the right to modify these Terms at any time. We will notify you of significant changes by updating the date at the top of this page and, where appropriate, through the App itself.</p>
+    <p>Your continued use of the App after changes are posted constitutes acceptance of the revised Terms. If you do not agree to the revised Terms, please stop using the App.</p>
+  </div>
+
+  <div class="policy-section" id="contact">
+    <h2><span class="num">12</span> Contact</h2>
+    <p>If you have any questions about these Terms of Service, please contact us. We aim to respond to all enquiries within 48 hours.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Questions about our terms?</h3>
+    <p>We are happy to clarify anything about these Terms of Service.</p>
+    <a href="mailto:support@casadiscoop.com">support@casadiscoop.com</a>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:support@casadiscoop.com">Support</a>
+  </div>
+  <p>© 2025 Vino — Wine Scanner. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
